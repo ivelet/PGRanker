@@ -1,0 +1,233 @@
+{
+  "model": "PGRanker",
+  "model_seeds": [
+    42,
+    43,
+    44
+  ],
+  "clinical_ids": "01-21 in supplementary-table order; source identifiers and free text excluded",
+  "files": [
+    {
+      "path": "benchmark_277/cases_281.tsv",
+      "source": "data/benchmark_cases_281.tsv",
+      "sha256": "dbe1df34b99216ef8b7c42a494765b4b8786aa42dfb6fe45f0a274b0af7020f8",
+      "bytes": 41563
+    },
+    {
+      "path": "baselines/benchmark_277.tsv",
+      "source": "results/comparison/per_case_metrics.tsv",
+      "sha256": "8bee0ca6dbc356e1caf655ef24db3f6027652accce91b91f6f540d6e2d882390",
+      "bytes": 212912
+    },
+    {
+      "path": "benchmark_277/case_manifest.tsv",
+      "source": "results/benchmark_comparison_prepared/case_manifest.tsv",
+      "sha256": "456763310bb321a839827a3f66d8714fc00eccb35ae08ade603b3121d7834531",
+      "bytes": 48963
+    },
+    {
+      "path": "perturbations/query_manifest.tsv.gz",
+      "source": "results/hpo_perturbation_suite/prepared/query_manifest.tsv",
+      "sha256": "34ee8f6884a5d898a6d17f419be5694c555f8124dfbf57c83a4b85e8b3234952",
+      "bytes": 1975971
+    },
+    {
+      "path": "baselines/perturbations/GADO.tsv.gz",
+      "source": "results/manuscript/PGRv2/phenotype_perturbation/seed_42/analysis/per_query_metrics.tsv",
+      "sha256": "cd5ae628c815e79d437660f05ba5c0c599027577f9ff93feebcb7f9e46f591f5",
+      "bytes": 226324
+    },
+    {
+      "path": "baselines/perturbations/Phen2Gene.tsv.gz",
+      "source": "results/manuscript/PGRv2/phenotype_perturbation/seed_42/analysis/per_query_metrics.tsv",
+      "sha256": "2a9bb6563547917c425e7b75df08f12680351ebda0a4f825962776254e4370b9",
+      "bytes": 222670
+    },
+    {
+      "path": "baselines/perturbations/CADA.tsv.gz",
+      "source": "results/manuscript/PGRv2/phenotype_perturbation/seed_42/analysis/per_query_metrics.tsv",
+      "sha256": "94addfe9a3d6cfb69282bb7df8170448fab0d4d464e281190bdf6b3fc3241a5e",
+      "bytes": 201894
+    },
+    {
+      "path": "clinical_21/cases.tsv",
+      "source": "results/manuscript/PGRv2/clinical_21_case/seed_42/cases.tsv",
+      "sha256": "717d0b0ba54ad30d71690aa4e5230d6045e068ba708cbf1cf23bbc1c89190088",
+      "bytes": 1061
+    },
+    {
+      "path": "baselines/clinical_21.tsv",
+      "source": "results/manuscript/PGRv2/clinical_21_case/seed_42/causal_gene_ranks.tsv",
+      "sha256": "17f3fcac2e30a84daab54d1482506f2ebb5b5c75cbba973aafbbc322e884d0b5",
+      "bytes": 414
+    },
+    {
+      "path": "predictions/benchmark_277/seed_42/per_case_results.tsv.gz",
+      "source": "results/manuscript/PGRv2/benchmark_277/seed_42/per_case_results.tsv",
+      "sha256": "4391d3497892763f6e7b7d58339a129f6db6cecc35cbd77ac55e82c532913562",
+      "bytes": 20690
+    },
+    {
+      "path": "predictions/architecture_ablation/components/seed_42/per_case_component_results.tsv.gz",
+      "source": "results/manuscript/PGRv2/architecture_ablation/components/seed_42/per_case_component_results.tsv",
+      "sha256": "5d8c3e293fe23336b349eb693a22665d42635aaa2c1c12f35cd8adf1b63875c3",
+      "bytes": 2245,
+      "columns": [
+        "cohort",
+        "case_id",
+        "causal_gene",
+        "raw_lookup_rank"
+      ]
+    },
+    {
+      "path": "predictions/architecture_ablation/zero_lookup/seed_42/benchmark_277/per_case_results.tsv.gz",
+      "source": "results/manuscript/PGRv2/architecture_ablation/zero_lookup/seed_42/benchmark_277/per_case_results.tsv",
+      "sha256": "e150cf36442cb93749d7cc457fef951eb0b8e70a640dfcd9197ee9065c7aac92",
+      "bytes": 22001
+    },
+    {
+      "path": "predictions/phenotype_perturbation/seed_42/analysis/per_case_condition_metrics.tsv.gz",
+      "source": "results/manuscript/PGRv2/phenotype_perturbation/seed_42/analysis/per_case_condition_metrics.tsv",
+      "sha256": "a46d980d2a2213216111d6e787c719ca06c97cc3c15fee83135cd1f7d588a22b",
+      "bytes": 526713
+    },
+    {
+      "path": "predictions/phenotype_perturbation/seed_42/analysis/condition_summary.tsv.gz",
+      "source": "results/manuscript/PGRv2/phenotype_perturbation/seed_42/analysis/condition_summary.tsv",
+      "sha256": "cb93f005fbc51e801d258d10412844b0a8462c4fc349ae8a0036457f6f648fdd",
+      "bytes": 17322
+    },
+    {
+      "path": "predictions/phenotype_perturbation/seed_42/analysis/resilience_summary.tsv.gz",
+      "source": "results/manuscript/PGRv2/phenotype_perturbation/seed_42/analysis/resilience_summary.tsv",
+      "sha256": "2cb4d1c340defbcb74e0d76092df1323f671c13f583b6a1eae2384c0b9cf62d5",
+      "bytes": 1197
+    },
+    {
+      "path": "predictions/clinical_21_case/seed_42/causal_gene_ranks.tsv.gz",
+      "source": "results/manuscript/PGRv2/clinical_21_case/seed_42/causal_gene_ranks.tsv",
+      "sha256": "eea1a225b1b5f53c33aee01c3de07e923e38aad369a44b17911188b73c6f775f",
+      "bytes": 400
+    },
+    {
+      "path": "predictions/benchmark_277/seed_43/per_case_results.tsv.gz",
+      "source": "results/manuscript/PGRv2/benchmark_277/seed_43/per_case_results.tsv",
+      "sha256": "7f7792f2c806305221b11716175aa6a255bf33824fc612399a737e01ed651bff",
+      "bytes": 20600
+    },
+    {
+      "path": "predictions/architecture_ablation/components/seed_43/per_case_component_results.tsv.gz",
+      "source": "results/manuscript/PGRv2/architecture_ablation/components/seed_43/per_case_component_results.tsv",
+      "sha256": "5d8c3e293fe23336b349eb693a22665d42635aaa2c1c12f35cd8adf1b63875c3",
+      "bytes": 2245,
+      "columns": [
+        "cohort",
+        "case_id",
+        "causal_gene",
+        "raw_lookup_rank"
+      ]
+    },
+    {
+      "path": "predictions/architecture_ablation/zero_lookup/seed_43/benchmark_277/per_case_results.tsv.gz",
+      "source": "results/manuscript/PGRv2/architecture_ablation/zero_lookup/seed_43/benchmark_277/per_case_results.tsv",
+      "sha256": "e34e117aa95090cccdec83884581368ce6ebf366dbbadd41fdf9b39393f9a083",
+      "bytes": 22017
+    },
+    {
+      "path": "predictions/phenotype_perturbation/seed_43/analysis/per_case_condition_metrics.tsv.gz",
+      "source": "results/manuscript/PGRv2/phenotype_perturbation/seed_43/analysis/per_case_condition_metrics.tsv",
+      "sha256": "99c6abad670e8e77b1d8cc7968f21e96033725476ea3129dc73fcae45ab03c02",
+      "bytes": 525922
+    },
+    {
+      "path": "predictions/phenotype_perturbation/seed_43/analysis/condition_summary.tsv.gz",
+      "source": "results/manuscript/PGRv2/phenotype_perturbation/seed_43/analysis/condition_summary.tsv",
+      "sha256": "eb0f292a0b8ea5c82587fcbdce9dbeb73864dbdcb5cdfc3334633516541d624f",
+      "bytes": 17311
+    },
+    {
+      "path": "predictions/phenotype_perturbation/seed_43/analysis/resilience_summary.tsv.gz",
+      "source": "results/manuscript/PGRv2/phenotype_perturbation/seed_43/analysis/resilience_summary.tsv",
+      "sha256": "2fb2ead20195498b7e599149cbe07ff5752972df36e415566cdb951614f39aad",
+      "bytes": 1194
+    },
+    {
+      "path": "predictions/clinical_21_case/seed_43/causal_gene_ranks.tsv.gz",
+      "source": "results/manuscript/PGRv2/clinical_21_case/seed_43/causal_gene_ranks.tsv",
+      "sha256": "d7add2cb14cf2c335a75fce73f7789ab842b9bcd6cb3b30e6d229f7e91dad298",
+      "bytes": 398
+    },
+    {
+      "path": "predictions/benchmark_277/seed_44/per_case_results.tsv.gz",
+      "source": "results/manuscript/PGRv2/benchmark_277/seed_44/per_case_results.tsv",
+      "sha256": "56238027fe6db8dd226987000c6d9b25e2b170ad46f9057c633a1f0d22b941e4",
+      "bytes": 20686
+    },
+    {
+      "path": "predictions/architecture_ablation/components/seed_44/per_case_component_results.tsv.gz",
+      "source": "results/manuscript/PGRv2/architecture_ablation/components/seed_44/per_case_component_results.tsv",
+      "sha256": "5d8c3e293fe23336b349eb693a22665d42635aaa2c1c12f35cd8adf1b63875c3",
+      "bytes": 2245,
+      "columns": [
+        "cohort",
+        "case_id",
+        "causal_gene",
+        "raw_lookup_rank"
+      ]
+    },
+    {
+      "path": "predictions/architecture_ablation/zero_lookup/seed_44/benchmark_277/per_case_results.tsv.gz",
+      "source": "results/manuscript/PGRv2/architecture_ablation/zero_lookup/seed_44/benchmark_277/per_case_results.tsv",
+      "sha256": "3be76003cd7f6a70eb56415c120498a96f6dc27d99fd37f56fc8164b9d2ab7fb",
+      "bytes": 21990
+    },
+    {
+      "path": "predictions/phenotype_perturbation/seed_44/analysis/per_case_condition_metrics.tsv.gz",
+      "source": "results/manuscript/PGRv2/phenotype_perturbation/seed_44/analysis/per_case_condition_metrics.tsv",
+      "sha256": "3cfa05eace6b84906c5df0e09170f9026ca77fcc0f79ae165261abf855ce4165",
+      "bytes": 527525
+    },
+    {
+      "path": "predictions/phenotype_perturbation/seed_44/analysis/condition_summary.tsv.gz",
+      "source": "results/manuscript/PGRv2/phenotype_perturbation/seed_44/analysis/condition_summary.tsv",
+      "sha256": "49d867c9bd1bb7af8b86c58450bf92295ecca6bc8e367e7151827e713d242fdf",
+      "bytes": 17317
+    },
+    {
+      "path": "predictions/phenotype_perturbation/seed_44/analysis/resilience_summary.tsv.gz",
+      "source": "results/manuscript/PGRv2/phenotype_perturbation/seed_44/analysis/resilience_summary.tsv",
+      "sha256": "209d4b5d4363a62522570b4d87eaa2755898a0d480db35959ca98932992da0d0",
+      "bytes": 1200
+    },
+    {
+      "path": "predictions/clinical_21_case/seed_44/causal_gene_ranks.tsv.gz",
+      "source": "results/manuscript/PGRv2/clinical_21_case/seed_44/causal_gene_ranks.tsv",
+      "sha256": "8d968c68a0a197e7e85a6a3ace8cbcad55d4bb9441d10a32292362eeca29bb27",
+      "bytes": 398
+    },
+    {
+      "path": "training_splits/train_omims.tsv",
+      "source": "results/PGR/classification_eval/train_omims.tsv",
+      "sha256": "c926721e35832bf0cb7434ae6430db671ab064a42dcfb831ab85b664d1548e7d",
+      "bytes": 54212
+    },
+    {
+      "path": "training_splits/val_omims.tsv",
+      "source": "results/PGR/classification_eval/val_omims.tsv",
+      "sha256": "2e9aab4207b98948a8377b1e6d3a451e7ba2b8610eefa07022bdc244861daa36",
+      "bytes": 11624
+    },
+    {
+      "path": "training_splits/test_omims.tsv",
+      "source": "results/PGR/classification_eval/test_omims.tsv",
+      "sha256": "0cb9659375a6c2c9f1a9b8cfec195884f275a9a27b350d04f5ec2e05cb3c4646",
+      "bytes": 11624
+    },
+    {
+      "path": "gene_id_index_mapping.tsv",
+      "source": "results/PGR/gene_net/processed/gene_id_index_mapping.tsv",
+      "sha256": "fa2f1106b85b0df343055912c13ae5564b0b9d378fb88bb86c61d91c37f891f6",
+      "bytes": 247628
+    }
+  ]
+}

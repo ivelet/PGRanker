@@ -1,0 +1,32 @@
+{
+  "change": "Replace obsolete absolute graph_inputs metadata path with the portable runtime path. Tensor storage and all other ZIP entries are byte-identical.",
+  "checkpoints": [
+    {
+      "seed": 42,
+      "path": "models/PGRv2/seed_42/classification_eval/best_by_val_hit50.pt",
+      "original_sha256": "1f00527a1b19e5ce500811943fc3796d65ccd6b1d23142aa5f90c15f9fb52b26",
+      "sha256": "64c7b192499e5c4d67fab3a5edc2f15e7ba80684fc6c42716d3c6ec677412a9e",
+      "changed_field": "graph_inputs",
+      "new_value": "data/runtime/PGRanker/graph_inputs",
+      "all_other_zip_payloads_identical": true
+    },
+    {
+      "seed": 43,
+      "path": "models/PGRv2/seed_43/classification_eval/best_by_val_hit50.pt",
+      "original_sha256": "06f3cd89aa3d36d309994e623ea972c15ea78dfae4ec42c2d376ef7179b23484",
+      "sha256": "449c04b3818c7f12840b6f01ce0e88b4fabe9cc92e1d2c9e522224d642d0eaa0",
+      "changed_field": "graph_inputs",
+      "new_value": "data/runtime/PGRanker/graph_inputs",
+      "all_other_zip_payloads_identical": true
+    },
+    {
+      "seed": 44,
+      "path": "models/PGRv2/seed_44/classification_eval/best_by_val_hit50.pt",
+      "original_sha256": "3f1f721e91a342faca5a108096e7ac665026d169386ee42906bd5e60cdb01bf8",
+      "sha256": "bc9af5411c5d58a923ee499e722ae12405b8981f2afbcd4c1d1e94d6217887c3",
+      "changed_field": "graph_inputs",
+      "new_value": "data/runtime/PGRanker/graph_inputs",
+      "all_other_zip_payloads_identical": true
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "model": "PGRanker",
+  "files": [
+    {
+      "path": "data/runtime/PGRanker/base/classification_eval/test_omims.tsv",
+      "bytes": 11624,
+      "sha256": "0cb9659375a6c2c9f1a9b8cfec195884f275a9a27b350d04f5ec2e05cb3c4646"
+    },
+    {
+      "path": "data/runtime/PGRanker/base/classification_eval/train_omims.tsv",
+      "bytes": 54212,
+      "sha256": "c926721e35832bf0cb7434ae6430db671ab064a42dcfb831ab85b664d1548e7d"
+    },
+    {
+      "path": "data/runtime/PGRanker/base/classification_eval/val_omims.tsv",
+      "bytes": 11624,
+      "sha256": "2e9aab4207b98948a8377b1e6d3a451e7ba2b8610eefa07022bdc244861daa36"
+    },
+    {
+      "path": "data/runtime/PGRanker/base/config.yml",
+      "bytes": 18,
+      "sha256": "35e56da9b24b9debf927542ce35769ab0a619ab8952b8634445153829890405d"
+    },
+    {
+      "path": "data/runtime/PGRanker/base/gene_net/processed/edges.pt",
+      "bytes": 22511244,
+      "sha256": "20b98a3f51cbb932edcaf1c3bfe2e7bfe0c8bce7d499bfb1c3b9a6009f467240"
+    },
+    {
+      "path": "data/runtime/PGRanker/base/gene_net/processed/gene_id_index_mapping.tsv",
+      "bytes": 247628,
+      "sha256": "fa2f1106b85b0df343055912c13ae5564b0b9d378fb88bb86c61d91c37f891f6"
+    },
+    {
+      "path": "data/runtime/PGRanker/graph_inputs/edge_index_symmetrized.pt",
+      "bytes": 36017127,
+      "sha256": "aa904a5b951c926c9be75b0d5b2a6db302e39830ee550da4cad6a9ca9bb3268d"
+    },
+    {
+      "path": "data/runtime/PGRanker/graph_inputs/edge_index_topk_50.pt",
+      "bytes": 18730323,
+      "sha256": "7dff69b416a0421dc7cfc228b83aacc6a8a81e13bc6e5eb70442dd3e3c695993"
+    },
+    {
+      "path": "data/runtime/PGRanker/graph_inputs/edge_weight_symmetrized.pt",
+      "bytes": 9005292,
+      "sha256": "3e6366c87ad7d13f5faa70a646009ec1d302a77b2a770b9ab025061e5db6b642"
+    },
+    {
+      "path": "data/runtime/PGRanker/graph_inputs/edge_weight_topk_50.pt",
+      "bytes": 4683480,
+      "sha256": "83f5c58cf377de05826f857209ae8ff346b82b8ef9621b01d37d044554b99118"
+    },
+    {
+      "path": "data/runtime/PGRanker/graph_inputs/manifest.json",
+      "bytes": 929,
+      "sha256": "fabf928e57a6f97311a4f0d439fa4f0ac2814b78c6335bb56b6635743b22f9af"
+    },
+    {
+      "path": "data/runtime/PGRanker/lookup/gene_index.tsv",
+      "bytes": 247629,
+      "sha256": "2bf083bb51189319226cb30b04fef00077b41b796a025d1b3fcd99f9a7b77c81"
+    },
+    {
+      "path": "data/runtime/PGRanker/lookup/hpo_gene_lookup.npz",
+      "bytes": 847093,
+      "sha256": "4220cdcbba53f8e6c1bc7d6449b5c09562521b86f022b4898fd875cc83884700"
+    },
+    {
+      "path": "data/runtime/PGRanker/lookup/hpo_gene_lookup_manifest.json",
+      "bytes": 437,
+      "sha256": "864d8c5189f4e2afbeee0e52212d19130b028146df314b22323cc3f4c2ca2106",
+      "original_sha256": "671db14b0d877d833e0182357a75a6c94f821345ccf2c3edf14509f495ac9054"
+    },
+    {
+      "path": "data/runtime/PGRanker/lookup/hpo_term_index.tsv",
+      "bytes": 133611,
+      "sha256": "2bfc966b6735aecf971f76d52c736427c6268d9f8774808241db14b5361eb211"
+    },
+    {
+      "path": "data/runtime/PGRanker/resources/HumanNet-XC-V3.tsv",
+      "bytes": 31813191,
+      "sha256": "d45931ef8e488f549e3e19e074c1035a5c28e2638a2bb5f5a5a8a55e2925282c"
+    },
+    {
+      "path": "data/runtime/PGRanker/resources/all_omim_associations.tsv",
+      "bytes": 774545,
+      "sha256": "a69c4066f6932fe77b9a5ec5774b0103fd26369bb2b5a47ad38b2e09cb171688"
+    },
+    {
+      "path": "data/runtime/PGRanker/resources/hp.obo",
+      "bytes": 11187434,
+      "sha256": "ddc8f8a99844b61cd27cdc17958a954dce55349d4d03f318e71426e1550b7f36"
+    },
+    {
+      "path": "data/runtime/PGRanker/resources/phenotype.hpoa",
+      "bytes": 35533311,
+      "sha256": "9e10da9c4b92c2d58f65e2fbd005a8511b5bfde43dd4a026564c72cf2918fbb3"
+    },
+    {
+      "path": "data/runtime/PGRanker/resources/phenotype_to_genes.txt",
+      "bytes": 66734263,
+      "sha256": "e9814624644925f34ae0183c1ae61d3323ec37929d6a9661c2e867fc79fd2417"
+    },
+    {
+      "path": "models/PGRv2/seed_42/classification_eval/best_by_val_hit50.pt",
+      "bytes": 14300470,
+      "sha256": "64c7b192499e5c4d67fab3a5edc2f15e7ba80684fc6c42716d3c6ec677412a9e",
+      "original_sha256": "1f00527a1b19e5ce500811943fc3796d65ccd6b1d23142aa5f90c15f9fb52b26"
+    },
+    {
+      "path": "models/PGRv2/seed_43/classification_eval/best_by_val_hit50.pt",
+      "bytes": 14300470,
+      "sha256": "449c04b3818c7f12840b6f01ce0e88b4fabe9cc92e1d2c9e522224d642d0eaa0",
+      "original_sha256": "06f3cd89aa3d36d309994e623ea972c15ea78dfae4ec42c2d376ef7179b23484"
+    },
+    {
+      "path": "models/PGRv2/seed_44/classification_eval/best_by_val_hit50.pt",
+      "bytes": 14300470,
+      "sha256": "bc9af5411c5d58a923ee499e722ae12405b8981f2afbcd4c1d1e94d6217887c3",
+      "original_sha256": "3f1f721e91a342faca5a108096e7ac665026d169386ee42906bd5e60cdb01bf8"
+    }
+  ]
+}

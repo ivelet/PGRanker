@@ -1,0 +1,2 @@
+condition	encoder_mode	feature_mode	edge_mode	use_direct_hpo_support	family	gat_layers	gat_residual	gat_use_edge_attr	fusion_mode	negative_mode	support_mask_probability	rescue_fraction	residual_beta_init	graph_gate_init
+candidate_authentic	dynamic_residual_gat	dynamic	topk50_weighted	1	confirmatory	1	1	1	residual_adaptive	mixed_hard	0.2	0.5	0.1	0.05

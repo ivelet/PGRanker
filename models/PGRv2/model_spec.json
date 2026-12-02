@@ -1,0 +1,31 @@
+{
+  "model": "PGRanker",
+  "model_kwargs": {
+    "gene_feature_dim": 1,
+    "n_hpo_terms": 8419,
+    "n_genes": 21592,
+    "hidden_dim": 256,
+    "gat_heads": 4,
+    "dropout": 0.25,
+    "encoder_mode": "dynamic_residual_gat",
+    "use_direct_hpo_support": true,
+    "gat_layers": 1,
+    "gat_residual": true,
+    "gat_use_edge_attr": true,
+    "fusion_mode": "residual_adaptive",
+    "residual_beta_init": 0.1,
+    "graph_gate_init": 0.05
+  },
+  "training": {
+    "seed": 42,
+    "negatives_per_positive": 1024,
+    "negative_mode": "mixed_hard",
+    "support_mask_probability": 0.2,
+    "rescue_fraction": 0.5,
+    "hard_negative_composition": "25% nonzero-support; 25% authentic-HumanNet neighbor; 25% highest-support competitor; 25% random"
+  },
+  "n_genes": 21592,
+  "n_hpo_terms": 8419,
+  "n_graph_edges": 1170568,
+  "lookup_nonzero": 557803
+}

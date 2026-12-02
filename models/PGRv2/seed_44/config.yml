@@ -1,0 +1,17 @@
+model:
+  hidden_dim: 256
+  gat_heads: 4
+  dropout: 0.25
+train:
+  lr: 0.001
+  weight_decay: 0.0001
+  max_epochs: 100
+  patience: 15
+  negatives_per_positive: 1024
+  batch_size: 32
+  eval_batch_size: 1
+  score_chunk: 4096
+  use_amp: true
+data:
+  hpoa_path: data/runtime/PGRanker/resources/phenotype.hpoa
+  all_omim_associations_path: data/runtime/PGRanker/resources/all_omim_associations.tsv

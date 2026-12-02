@@ -1,0 +1,6 @@
+# CPU-only manuscript tables/figures; no Torch or model tensors needed.
+numpy==2.2.4
+pandas==3.0.6
+scipy==1.17.1
+matplotlib==3.11.2
+Jinja2==3.1.6

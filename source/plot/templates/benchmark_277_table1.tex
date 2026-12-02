@@ -1,0 +1,24 @@
+\begin{table*}[!t]
+\caption{\textbf{Ranking performance on Benchmark-277.}
+We report the recall@$k$, mean reciprocal rank (MRR), and the median
+causal gene rank across the 277-case benchmark for all four methods.
+P-values were computed using a one-sided Wilcoxon signed-rank test
+on per-case reciprocal ranks versus PGRanker (PGR) and Holm-corrected
+across the three baselines. We observe that PGRanker achieves the best
+overall recall@$k$ across all values of $k$, particularly recovering
+the causal gene at rank 1 in 13.96\% of cases. PGRanker also achieves
+the lowest median causal gene rank, most consistently ranking the
+causal gene highly.}
+\label{tab:benchmark_277}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+Metric & GADO & Phen2Gene & CADA & PGRanker (PGR) & PGR 95\% CI \\
+\midrule
+@@ROWS@@
+\bottomrule
+\end{tabular*}
+\begin{tablenotes}
+\item Recall@$k$ denotes the percentage of cases for which the causal gene was ranked within the top $k$ candidates. Lower median rank (of the causal gene) indicates better performance. PGR metrics are reported as the average over 3 seeds, with the median rank rounded to the nearest integer. Boldface indicates the best-performing method for each metric.
+\item The final column reports pointwise 95\% percentile bootstrap confidence intervals for PGR MRR and Recall@$k$, using @@RESAMPLES@@ case-level resamples after averaging per-case metrics across seeds 42, 43, and 44. These intervals quantify case-sampling uncertainty conditional on the three trained models.
+\end{tablenotes}
+\end{table*}

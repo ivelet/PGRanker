@@ -1,0 +1,47 @@
+# Local development archive, manuscript working files and runtime environment
+/dev/
+/.venv-analysis/
+/manuscript/
+/README_dev
+/.conda/
+/.cache/
+/.config/
+/.home/
+/.local/
+/.tmp/
+/.agents/
+/.codex/
+/.aws/
+/logs/
+/results/
+/tmp/
+/work/
+.vscode/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.out
+*.err
+*.zip
+*.tar.gz
+*.aux
+*.log
+
+# Small frozen release inputs are versioned; external runtime resources are not.
+/data/*
+!/data/README.md
+!/data/release/
+/data/runtime/
+
+# Canonical metadata is versioned. Checkpoints/runtime links travel separately.
+models/**/*.pt
+models/**/*.pth
+models/**/*.ckpt
+models/**/data/processed
+/models/PGRv2/graph_inputs
+/models/retrained/
+
+# Generated manuscript figures remain local and can be rebuilt from saved inputs.
+/plots/*
+
+/PGRanker-runtime.tar.gz.sha256

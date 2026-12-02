@@ -1,0 +1,7 @@
+{
+  "encoder_mode": "dynamic_residual_gat",
+  "feature_mode": "dynamic",
+  "edge_mode": "topk50_weighted",
+  "use_direct_hpo_support": true,
+  "seed": 42
+}
